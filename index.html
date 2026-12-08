@@ -1,810 +1,753 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyễn Văn Vượng - Portfolio Marketing Manager</title>
-    <meta name="description" content="Portfolio Marketing Manager Nguyễn Văn Vượng - Hơn 7 năm kinh nghiệm (4+ năm Quản lý báo cáo Ban Giám đốc), chuyên sâu Hoạch định Marketing Plan & ngân sách 350–400 triệu/tháng bám sát P&L, Tổ chức đội ngũ In-house, Chiến lược Multi-channel (Paid Ads, SEO & GEO) và ứng dụng AI Agent & Workflow Automation.">
-    <!-- Open Graph for Zalo / Social sharing -->
-    <meta property="og:title" content="Nguyễn Văn Vượng - Marketing Manager">
-    <meta property="og:description" content="Hơn 7 năm kinh nghiệm (4+ năm Quản lý báo cáo Ban Giám đốc), chuyên sâu Hoạch định Marketing Plan & ngân sách 350–400 triệu/tháng bám sát P&L, Tổ chức đội ngũ In-house, Chiến lược Multi-channel (Paid Ads, SEO & GEO) và ứng dụng AI Agent & Workflow Automation.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vuong974.github.io/portfolio/">
-    <meta property="og:image" content="https://vuong974.github.io/portfolio/assets/avatar.jpg">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-    <!-- 0. STICKY NAVBAR -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <a href="#hero" class="brand-name">Nguyễn Văn Vượng</a>
-                <span class="brand-badge">Marketing Manager</span>
-            </div>
-
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#nang-luc" class="nav-link">Năng Lực</a></li>
-                <li><a href="#du-an" class="nav-link">Dự Án</a></li>
-                <li><a href="#lien-he" class="nav-link">Liên Hệ</a></li>
-            </ul>
-
-            <div class="nav-actions">
-                <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-                    <span>☰</span>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- 1. HERO & METRICS -->
-    <section class="hero" id="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-avatar-box">
-                    <img src="assets/avatar.jpg" alt="Nguyễn Văn Vượng" class="hero-avatar">
-                </div>
-
-                <div class="hero-text">
-                    <h1>NGUYỄN VĂN VƯỢNG</h1>
-                    <div class="hero-role">Marketing Manager</div>
-                    <p class="hero-desc">
-                        Hơn 7 năm kinh nghiệm Marketing (4+ năm trực tiếp quản lý toàn bộ phòng Marketing báo cáo Ban Giám đốc) qua cả 2 mô hình Dịch vụ Doanh nghiệp (B2B) và Chuỗi Bán lẻ (B2C). Thế mạnh cốt lõi: <strong>Hoạch định Marketing Plan &amp; quản trị ngân sách (Budget &amp; P&amp;L)</strong> bám sát mục tiêu doanh thu; <strong>tổ chức, đào tạo đội ngũ In-house</strong> kết hợp <strong>AI Agent &amp; Workflow Automation</strong>; và <strong>đối soát chất lượng Lead (MQL ➔ SQL) hàng tuần cùng khối Sales</strong> để chuyển hóa ngân sách Marketing thành doanh thu &amp; hợp đồng thực tế.
-                    </p>
-
-
-                    <div class="hero-contact-inline">
-                        <div class="hero-contact-item">
-                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                            <a href="tel:0868772540" style="color:inherit; text-decoration:none;"><strong>0868.772.540</strong></a>
-                            <a href="https://zalo.me/0868772540" target="_blank" class="zalo-pill">Zalo ↗</a>
-                        </div>
-                        <div class="hero-contact-item">
-                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                            <a href="mailto:vuongnv.upgrade@gmail.com" style="color:inherit; text-decoration:none;">vuongnv.upgrade@gmail.com</a>
-                        </div>
-                        <div class="hero-contact-item">
-                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                            <span>Định Công, Hoàng Mai, Hà Nội</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- METRICS BANNER -->
-            <div class="metrics-banner">
-                <div class="metric-card">
-                    <div class="metric-number">7 Năm</div>
-                    <div class="metric-label">Kinh Nghiệm Marketing</div>
-                    <div class="metric-desc">Trong đó có 4+ năm cấp Manager</div>
-                </div>
-                <div class="metric-card">
-                    <div class="metric-number">350 – 400Tr</div>
-                    <div class="metric-label">Marketing Budget / Tháng</div>
-                    <div class="metric-desc">Kiểm soát chặt chỉ số CIR &amp; ROAS</div>
-                </div>
-                <div class="metric-card">
-                    <div class="metric-number">5 Nhân Sự</div>
-                    <div class="metric-label">Quy Mô Team In-house</div>
-                    <div class="metric-desc">Paid Ads, SEO, Content, Design</div>
-                </div>
-                <div class="metric-card">
-                    <div class="metric-number">B2C & B2B</div>
-                    <div class="metric-label">Mô Hình Đã Quản Trị</div>
-                    <div class="metric-desc">Dịch vụ B2B & Chuỗi bán lẻ O2O</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- 2. NĂNG LỰC QUẢN TRỊ CỐT LÕI -->
-    <section class="section section-white" id="nang-luc">
-        <div class="container">
-            <div class="section-header text-left">
-                <span class="section-tag">Năng Lực Quản Trị Cốt Lõi</span>
-                <h2 class="section-title">Hoạch Định Theo Mục Tiêu Doanh Thu &amp; Tổ Chức Bộ Máy Thực Chiến</h2>
-                <p class="section-subtitle">
-                    Kết hợp kỷ luật quản trị ngân sách với sự am hiểu sâu hệ thống MarTech, Tracking &amp; AI Automation để phân công đúng người, kiểm soát sát chất lượng đầu ra và chủ động tháo gỡ điểm nghẽn cùng đội ngũ.
-                </p>
-            </div>
-
-            <div class="skills-grid">
-                <!-- Card 01 -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <div class="skill-card-badge">01</div>
-                        <div class="skill-card-title">Hoạch Định Marketing Plan &amp; Quản Trị Ngân Sách (P&amp;L)</div>
-                    </div>
-                    <div class="skill-card-body">
-                        Xây dựng Marketing Plan tổng thể năm/quý/tháng bám sát mục tiêu doanh thu tăng trưởng của doanh nghiệp. Phân bổ ngân sách Multi-channel khoa học, kiểm soát chặt chẽ chỉ số CIR (Chi phí Marketing/Doanh thu); thiết lập hệ thống Conversion Tracking chuẩn xác (GA4, GTM, Offline Conversions) và Management Dashboard trực quan trên Looker Studio cho Ban Giám đốc.
-                    </div>
-                    <div class="skill-deliverables">
-                        <div class="skill-deliv-title">Đầu ra cụ thể</div>
-                        <ul class="skill-deliv-items">
-                            <li>Marketing Plan &amp; bảng phân bổ ngân sách chi tiết Multi-channel theo mục tiêu doanh thu</li>
-                            <li>Hệ thống kiểm soát chỉ số CIR (Chi phí/Doanh thu) và hiệu quả P&amp;L Marketing</li>
-                            <li>Hệ thống Conversion Tracking và Dashboard báo cáo hiệu quả (ROI / ROAS) cho Ban Giám đốc</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Card 02 -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <div class="skill-card-badge">02</div>
-                        <div class="skill-card-title">Tổ Chức Đội Ngũ In-house, SOP &amp; Workflow Automation</div>
-                    </div>
-                    <div class="skill-card-body">
-                        Trực tiếp tuyển dụng, đào tạo chuyên môn và xây dựng khung KPI gắn liền với kết quả kinh doanh thực tế cho Team In-house. Số hóa toàn bộ Workflow giao việc, phê duyệt Creative Assets và quy trình chuẩn (SOP) trên Lark Base; tiên phong triển khai AI Agent &amp; Workflow Automation giúp tối ưu năng suất và quỹ lương bộ phận.
-                    </div>
-                    <div class="skill-deliverables">
-                        <div class="skill-deliv-title">Đầu ra cụ thể</div>
-                        <ul class="skill-deliv-items">
-                            <li>Khung năng lực chuyên môn, lộ trình Onboarding / Training và tiêu chuẩn KPI gắn liền doanh số</li>
-                            <li>Hệ thống Workflow giao việc, phê duyệt Creative Assets và quy trình (SOP) trên Lark Base</li>
-                            <li>Hệ thống AI Agent và kịch bản Workflow Automation giúp tối ưu năng suất &amp; quỹ lương bộ phận</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Card 03 -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <div class="skill-card-badge">03</div>
-                        <div class="skill-card-title">Chiến Lược Thị Trường, Branding &amp; Multi-channel</div>
-                    </div>
-                    <div class="skill-card-body">
-                        Nghiên cứu thị trường và nhu cầu khách hàng, xác định thông điệp định vị cạnh tranh (Brand Positioning &amp; USP) cho các sản phẩm, dịch vụ chủ lực. Quản trị đồng bộ Paid Ads với Chiến lược SEO &amp; GEO (AI Search) nhằm phát triển nguồn Organic Traffic bền vững; chuẩn hóa Brand Guideline và tối ưu trải nghiệm &amp; chuyển đổi trên hệ thống Website (UI/UX &amp; CRO).
-                    </div>
-                    <div class="skill-deliverables">
-                        <div class="skill-deliv-title">Đầu ra cụ thể</div>
-                        <ul class="skill-deliv-items">
-                            <li>Bản nghiên cứu thị trường, định vị thương hiệu (Brand Positioning &amp; USP) và chiến lược Integrated Multi-channel</li>
-                            <li>Chiến lược SEO &amp; GEO đưa từ khóa chủ lực lên Top Google và công cụ tìm kiếm AI (AI Search)</li>
-                            <li>Hệ thống Website chuẩn hóa Brand Guideline, tối ưu trải nghiệm người dùng (UI/UX) và tỷ lệ chuyển đổi (CRO)</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Card 04 -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <div class="skill-card-badge">04</div>
-                        <div class="skill-card-title">Đồng Bộ Kinh Doanh (Sales Alignment) &amp; Tối Ưu Doanh Số</div>
-                    </div>
-                    <div class="skill-card-body">
-                        Chủ trì đối soát chất lượng Lead (MQL ➔ SQL) sang hợp đồng thực tế hàng tuần (Weekly Sync) cùng khối Sales để nắm bắt phản hồi thị trường. Linh hoạt điều chuyển ngân sách Marketing theo Conversion Rate, tính mùa vụ và tồn kho; đồng thời phát triển chuỗi B2B Webinar cùng phễu Lead Magnet &amp; Lead Nurturing dài hạn.
-                    </div>
-                    <div class="skill-deliverables">
-                        <div class="skill-deliv-title">Đầu ra cụ thể</div>
-                        <ul class="skill-deliv-items">
-                            <li>Cơ chế đối soát chất lượng Lead (MQL ➔ SQL) và Conversion Rate hàng tuần (Weekly Sync) cùng khối Sales</li>
-                            <li>Kế hoạch điều phối ngân sách (Budget Allocation) linh hoạt bám sát doanh số thực tế, mùa vụ và tồn kho</li>
-                            <li>Chuỗi B2B Webinar chuyên ngành và phễu Lead Magnet &amp; Lead Nurturing nuôi dưỡng khách hàng dài hạn</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. QUẢN TRỊ NGÂN SÁCH & 10 DỰ ÁN THỰC TẾ ĐÃ TRIỂN KHAI -->
-    <section class="section" id="du-an">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Kinh Nghiệm Làm Việc</span>
-                <h2 class="section-title">Quản Trị Ngân Sách & 10 Dự Án Thực Tế Đã Triển Khai</h2>
-                <p class="section-subtitle">
-                    7 năm kinh nghiệm làm nghề (hơn 4 năm ở vai trò quản lý) qua 2 mô hình kinh doanh: Dịch vụ Doanh nghiệp B2B và Chuỗi Bán lẻ B2C; dưới đây là tổng quan quy mô phụ trách tại 2 đơn vị và 10 dự án cụ thể đã triển khai.
-                </p>
-            </div>
-
-            <!-- ================= LỚP 1: TỔNG QUAN 2 DOANH NGHIỆP ================= -->
-            <div class="company-overview-grid">
-<!-- THẺ CÔNG TY 1: KNA CERT -->
-                <div class="company-card">
-                    <div class="company-card-header">
-                        <span class="company-badge">Mô hình Dịch vụ B2B</span>
-                        <h3 class="company-name">KNA CERT (CÔNG TY TNHH CHỨNG NHẬN KNA)</h3>
-                        <div class="company-role-bar">
-                            <span class="company-time-badge">
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
-                                08/2024 – Hiện tại
-                            </span>
-                            <div class="company-role-info">
-                                <span class="company-role-title">Deputy Marketing Manager</span>
-                                <span class="company-role-note">(Phó phòng – Quản lý toàn bộ phòng Marketing, báo cáo BGĐ)</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="company-pnl-grid">
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">350 – 400Tr</div>
-                            <div class="company-pnl-lbl">Marketing Budget / Tháng</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">400 – 500 Leads</div>
-                            <div class="company-pnl-lbl">Từ Paid Ads / Th (Tổng ~700 Leads)</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">15% – 18%</div>
-                            <div class="company-pnl-lbl">CIR – Chi Phí / Doanh Thu (40–50 HĐ)</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">5 Nhân Sự</div>
-                            <div class="company-pnl-lbl">Team In-house (Ads, SEO, Content, Design)</div>
-                        </div>
-                    </div>
-                </div>
-
-<!-- THẺ CÔNG TY 2: LAPVIP -->
-                <div class="company-card">
-                    <div class="company-card-header">
-                        <span class="company-badge green">Mô hình Chuỗi Bán Lẻ B2C</span>
-                        <h3 class="company-name">LAPVIP (CÔNG TY TNHH LPL VIỆT NAM)</h3>
-                        <div class="company-role-bar">
-                            <span class="company-time-badge green">
-                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
-                                10/2019 – 08/2024 (Gần 5 Năm)
-                            </span>
-                            <div class="company-role-info">
-                                <span class="company-role-title">Marketing Manager</span>
-                                <span class="company-role-note">(Marketing Executive ➔ Bổ nhiệm 01/2022)</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="company-pnl-grid">
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">5 – 8 Tỷ</div>
-                            <div class="company-pnl-lbl">Doanh Số Chuỗi / Tháng</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">5.0% – 5.8%</div>
-                            <div class="company-pnl-lbl">CIR – Ad Spend / Doanh Thu (~300Tr/th)</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">25% – 30%</div>
-                            <div class="company-pnl-lbl">Organic Revenue (SEO) • Paid Ads 50%–55%</div>
-                        </div>
-                        <div class="company-pnl-box">
-                            <div class="company-pnl-val">1 ➔ 3 Showroom</div>
-                            <div class="company-pnl-lbl">Mở Rộng HN &amp; HCM • Team In-house 4 NS</div>
-                        </div>
-                    </div>
-                </div>
-                        </div>
-
-            <!-- ================= LỚP 2: DANH MỤC 10 DỰ ÁN THỰC TẾ ================= -->
-            <div class="projects-container">
-<div class="projects-header-bar">
-                    <h3 class="projects-subheading">10 Dự Án &amp; Chiến Dịch Tiêu Biểu Đã Triển Khai</h3>
-                    <div class="project-filters">
-                        <button class="proj-filter-btn active" data-filter="all">
-                            <span class="filter-label">Tất Cả Dự Án</span>
-                            <span class="filter-count">10</span>
-                        </button>
-                        <button class="proj-filter-btn" data-filter="paid-ads">
-                            <span class="filter-label">Paid Ads &amp; Lead Funnel</span>
-                            <span class="filter-count">03</span>
-                        </button>
-                        <button class="proj-filter-btn" data-filter="seo-geo">
-                            <span class="filter-label">SEO Strategy &amp; Website</span>
-                            <span class="filter-count">02</span>
-                        </button>
-                        <button class="proj-filter-btn" data-filter="brand-events">
-                            <span class="filter-label">Branding &amp; B2B Webinar</span>
-                            <span class="filter-count">02</span>
-                        </button>
-                        <button class="proj-filter-btn" data-filter="martech-ai">
-                            <span class="filter-label">AI Agent &amp; Workflow Automation</span>
-                            <span class="filter-count">03</span>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="projects-grid">
-                    <!-- DỰ ÁN 01 -->
-                    <!-- DỰ ÁN 01 -->
-                    <div class="project-card" data-category="paid-ads">
-                        <div>
-                            <div class="project-meta-row">
-                                <div class="project-meta-left">
-                                    <span class="project-num-badge">DỰ ÁN 01</span>
-                                    <span class="project-category-pill pill-paid">Paid Ads &amp; Lead Funnel</span>
-                                </div>
-                                <div class="project-scope-badge">
-                                    <span class="scope-company company-kna">KNA CERT</span>
-                                    <span class="scope-divider">•</span>
-                                    <span class="scope-desc">Conversion Tracking &amp; Scale-up</span>
-                                </div>
-                            </div>
-                            <div class="project-title">Tái Cơ Cấu Ngân Sách &amp; Conversion Tracking Google Ads: Scale-up Từ 100 – 150 Lên 400 – 500 Qualified Leads/Tháng, Tối Ưu CPL 500 – 600K (Budget 300 – 330Tr/Tháng)</div>
-                            <div class="project-body-blocks">
-                                <div class="project-block-item">
-                                    <span class="project-block-label ch">🎯 Bài toán:</span>
-                                    <span>Thời điểm mới tiếp quản, kênh Google Ads bị nghẽn ở mức chi tiêu ~100 triệu/tháng, chỉ mang về 100 – 150 lead/tháng do CPL bị đẩy lên quá cao (~1 – 1,29 triệu/Lead). Nguyên nhân cốt lõi là hệ thống Conversion Tracking cũ ghi nhận sai lệch, khiến thuật toán Smart Bidding không phân biệt được B2B Lead thật với tệp tìm tài liệu miễn phí, dẫn đến phân bổ ngân sách dàn trải và không thể Scale-up.</span>
-                                </div>
-                                <div class="project-block-item">
-                                    <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                    <span>Thiết lập cơ chế đồng bộ dữ liệu chất lượng Lead thực tế từ khối Sales ngược lại cho Google Ads qua Enhanced Conversions &amp; Offline Conversion Tracking, giúp Smart Bidding phân phối đúng tệp doanh nghiệp có nhu cầu thật; hạ CPL thực tế xuống mức tối ưu 500.000 – 600.000đ/Lead và Scale-up ổn định lên 400 – 500 Qualified Leads/tháng từ kênh Paid Ads. Đồng thời tái quy hoạch cấu trúc Campaign ưu tiên ngân sách cho các tiêu chuẩn xuất khẩu chủ lực có Conversion Rate sang hợp đồng cao.</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="project-metrics-row">
-                                <div class="proj-metric-chip">CPL thực tế: <strong>500K – 600K / Lead (Giảm ~50%)</strong></div>
-                                <div class="proj-metric-chip">Sản lượng Paid Ads: <strong>100 – 150 ➔ 400 – 500 Qualified Leads/tháng (Budget 300 – 330Tr)</strong></div>
-                                <div class="proj-metric-chip">Kiểm soát chất lượng: <strong>Offline Conversion Tracking &amp; Đối soát cùng Sales</strong></div>
-                            </div>
-                            <div class="project-proof-row">
-                                <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                <button type="button" class="proj-proof-btn" data-lightbox-src="assets/google-ads-kna-after.png" data-lightbox-caption="Báo cáo Google Ads KNA Cert sau tối ưu (Tháng 3/2026): Chi tiêu 325 Tr đ, mang lại 400 – 500 lead chất lượng cao đã đối soát cùng Sales, chi phí lead thực tế tối ưu 500.000 – 600.000 đ">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem báo cáo tăng trưởng (T3/2026: 325Tr • Đạt 400 – 500 Lead • CPL 500K – 600K)</span>
-                                </button>
-                                <button type="button" class="proj-proof-btn secondary" data-lightbox-src="assets/google-ads-kna-before.png" data-lightbox-caption="Báo cáo Google Ads KNA Cert thời điểm tiếp quản (Tháng 8/2024): Chi tiêu 103 Tr đ, chỉ đạt 100 – 150 lead/tháng, CPL bị đẩy lên ~1 – 1,29 Tr đ">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem báo cáo ban đầu (T8/2024: 103Tr • 100 – 150 Lead • CPL ~1Tr – 1,29Tr)</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DỰ ÁN 02 -->
-                    <!-- DỰ ÁN 02 -->
-                                        <div class="project-card" data-category="brand-events">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 02</span>
-                                                        <span class="project-category-pill pill-brand">Branding &amp; B2B Webinar</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-kna">KNA CERT</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">B2B Webinar &amp; Event</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Khởi Xướng &amp; Điều Phối Chuỗi B2B Webinar Chuyên Ngành (ESG, CSR, ISO): Thu Hút 200 – 300 Cấp Quản Lý Nhà Máy / Kỳ</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Với các tiêu chuẩn xuất khẩu mới (ESG, CSR, BSCI, SMETA) có giá trị hợp đồng cao (Deal Size 30 – 100 triệu+), ban lãnh đạo các nhà máy hiếm khi ra quyết định ký ngay qua mẫu quảng cáo ngắn hạn (Direct Ads) nếu chưa đánh giá được năng lực chuyên gia của đơn vị tư vấn.</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Khởi xướng chuỗi B2B Webinar &amp; Hội thảo định kỳ (2 – 3 kỳ/tháng); phối hợp cùng đội ngũ chuyên gia xây dựng nội dung giải quyết sát vướng mắc kiểm xưởng thực tế. Điều phối Multi-channel Promotion thu hút đúng tệp Chủ doanh nghiệp và Quản lý QA/HSE tham dự với CPL thấp; sau sự kiện sàng lọc danh sách Hot Leads / SQL có nhu cầu kiểm xưởng cấp thiết bàn giao ngay cho đội ngũ Sales tư vấn chuyên sâu.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div class="project-metrics-row">
-                                                    <div class="proj-metric-chip">Quy mô thu hút: <strong>200 – 300 Leads đăng ký/kỳ (2–3 kỳ/tháng)</strong></div>
-                                                    <div class="proj-metric-chip">CPL sự kiện: <strong>~80.000 – 120.000đ/Lead (Budget 20–30Tr/tháng)</strong></div>
-                                                    <div class="proj-metric-chip">Giá trị hợp đồng (Deal Size): <strong>30 – 100 Triệu+</strong></div>
-                                                </div>
-                                                <div class="project-proof-row">
-                                                    <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/lark-workspace-webinar.png" data-lightbox-caption="Bảng quản lý 14 kỳ Webinar B2B thực tế trên Lark Base (Webinar Master)">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem bảng quản lý 14 kỳ Webinar thực tế</span>
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                    <!-- DỰ ÁN 03 -->
-                    <!-- DỰ ÁN 03 -->
-                                        <div class="project-card" data-category="seo-geo">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 03</span>
-                                                        <span class="project-category-pill pill-seo">SEO Strategy &amp; Website</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-lapvip">LAPVIP</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">Organic Search (SEO)</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Phát Triển Kênh Organic Search (SEO) Từ 0 Vượt 25.000+ Organic Traffic/Tháng: Đóng Góp 25% – 30% Tổng Doanh Số Toàn Chuỗi</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Ở phân khúc laptop doanh nhân &amp; đồ họa cao cấp (AOV 22 – 28 triệu/máy), khách hàng thường tìm kiếm đích danh tên dòng máy và cấu hình chi tiết. Nếu phụ thuộc hoàn toàn vào Paid Ads cho hàng trăm mã SKU sẽ đẩy chi phí Marketing (CAC) lên rất cao và bỏ lỡ lượng lớn khách hàng tìm mua ngay mỗi khi thị trường ra mắt dòng máy mới mà chuỗi có sẵn hàng.</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Trực tiếp tái cấu trúc website và đào tạo nhân sự triển khai SEO tổng thể đưa từ khóa sản phẩm chủ lực lên Top Google, giảm phụ thuộc Paid Ads:
-                                                        <br>• <strong>Quy hoạch Site Architecture theo Search Intent mua hàng:</strong> Phân tầng Category rõ ràng từ Thương hiệu ➔ Dòng máy ➔ Phiên bản cấu hình, giúp tối ưu UX tra cứu và công cụ tìm kiếm Crawl &amp; Index dữ liệu hiệu quả.
-                                                        <br>• <strong>Chuẩn hóa nền tảng Technical SEO:</strong> Tối ưu Page Speed / Core Web Vitals, triển khai Product Schema (hiển thị giá bán &amp; tình trạng kho trên SERP) và xử lý triệt để lỗi Duplicate Content qua thẻ Canonical giữa các phiên bản cấu hình.
-                                                        <br>• <strong>Đào tạo Team Content đón đầu sản phẩm mới:</strong> Định hướng tuyến Content tư vấn chuyên sâu và tối ưu On-page sớm cho các dòng máy mới về kho, đưa hàng loạt từ khóa SKU chủ lực vào Top 1 – Top 5 Google Search Console để kéo khách Organic về 3 Showroom.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div class="project-metrics-row">
-                                                    <div class="proj-metric-chip">Organic Traffic: <strong>0 ➔ 25.000+ (Đỉnh 27.1K/tháng)</strong></div>
-                                                    <div class="proj-metric-chip">Organic Revenue: <strong>Đóng góp 25% – 30% doanh số Non-paid toàn chuỗi</strong></div>
-                                                    <div class="proj-metric-chip">Thứ hạng SKU chủ lực: <strong>Top 1 – Top 5 Google Search Console</strong></div>
-                                                </div>
-                                                <div class="project-proof-row">
-                                                    <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/seo-lapvip-gsc.png" data-lightbox-caption="Báo cáo Google Search Console lapvip.vn: Thứ hạng Top 1 Brand Lapvip (9.3K clicks, CTR 74.8%) và Top 1 – Top 5 các dòng máy chủ lực (Razer Blade, Dell Precision, Samsung, Lenovo)">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem thứ hạng từ khóa Google Search Console</span>
-                                                    </button>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/seo-lapvip-semrush.png" data-lightbox-caption="Báo cáo Semrush All-time lapvip.vn: Tăng trưởng Organic Traffic từ số 0 lên đỉnh ~27.1K/tháng, 5.700+ từ khóa tự nhiên và 151 lượt trích dẫn AI Search">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem biểu đồ tăng trưởng (Semrush)</span>
-                                                    </button>
-                                                    <a href="https://lapvip.vn/" target="_blank" rel="noopener" class="proj-proof-btn secondary">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Mở Web Lapvip ↗</span>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                    <!-- DỰ ÁN 04 -->
-                    <div class="project-card" data-category="paid-ads">
-                        <div>
-                            <div class="project-meta-row">
-                                <div class="project-meta-left">
-                                    <span class="project-num-badge">DỰ ÁN 04</span>
-                                    <span class="project-category-pill pill-paid">Quảng Cáo &amp; Phễu Khách Hàng</span>
-                                </div>
-                                <div class="project-scope-badge">
-                                    <span class="scope-company company-lapvip">LAPVIP</span>
-                                    <span class="scope-divider">•</span>
-                                    <span class="scope-desc">Mở rộng chuỗi O2O &amp; Tối ưu CIR / ROAS</span>
-                                </div>
-                            </div>
-                            <div class="project-title">Hoạch Định Marketing Mở Rộng Chuỗi Từ 1 Lên 3 Showroom (Hà Nội &amp; TP.HCM): Chốt 70% – 80% Khách Tại Điểm Bán, Kiểm Soát CIR Quảng Cáo Chỉ 5.0% – 5.8% Doanh Thu</div>
-                            <div class="project-body-blocks">
-                                <div class="project-block-item">
-                                    <span class="project-block-label ch">🎯 Bài toán:</span>
-                                    <span>Khi mở rộng từ 1 cơ sở tại Hà Nội lên 3 Showroom ở cả Hà Nội và TP.HCM với dòng laptop giá trị cao (AOV 22 – 28 triệu/máy), bài toán lớn nhất là làm sao kéo đủ lượng khách đều đặn cho các cơ sở mới mà không rơi vào cuộc đua giảm giá bào mòn biên lợi nhuận (Profit Margin) như các chuỗi bán lẻ đại trà. Song song đó, đặc thù đồ công nghệ mất giá nhanh mỗi khi ra đời máy mới, nếu phân bổ ngân sách Paid Ads lệch nhịp với tồn kho (Inventory) thực tế sẽ gây đọng vốn lớn.</span>
-                                </div>
-                                <div class="project-block-item">
-                                    <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                    <span>Trực tiếp lập Marketing Plan tổng thể gắn với bài toán P&amp;L toàn chuỗi, quản trị ngân sách ~300 triệu/tháng và điều hành Team In-house 4 nhân sự (Content, Design, Video/Media):
-                                    <br>• <strong>Định vị phân khúc cao cấp &amp; Triển khai mô hình O2O đưa khách ra Showroom:</strong> Không chạy đua giá rẻ đại trà mà tập trung vào tệp khách mua dòng máy Doanh nhân &amp; Đồ họa cần máy chuẩn nguyên bản và tư vấn kỹ thuật sâu. Kết hợp đồng bộ Paid Ads đa kênh (Google Ads, Meta Ads) với tuyến Video Review kiểm tra máy thực tế tại Showroom để xóa tâm lý e ngại mua hàng giá trị cao, kéo khách đến trải nghiệm trực tiếp tại 3 Showroom (In-store Conversion Rate đạt 70% – 80%) và mở rộng đơn giao toàn quốc.
-                                    <br>• <strong>Phân bổ ngân sách theo nhóm SKU chủ lực &amp; Seasonal Campaigns:</strong> Chia ngân sách bám sát cơ cấu hàng hóa thay vì chạy dàn trải — ưu tiên nguồn lực cho các dòng máy bán chạy tạo doanh thu đều và nhóm cấu hình có Profit Margin tốt; đồng thời chủ động triển khai các Seasonal Campaigns đón trước các đợt cao điểm trong năm (Back-to-School, Black Friday, Lễ Tết), giúp kênh Paid Ads đóng góp 50% – 55% tổng doanh số với ROAS đạt 9x – 11x.
-                                    <br>• <strong>Đồng bộ sát cùng 3 Showroom &amp; Inventory để xoay vòng vốn nhanh:</strong> Duy trì rà soát định kỳ với Quản lý 3 Showroom để điều chỉnh trọng tâm Paid Ads theo sức mua thực tế giữa Hà Nội – TP.HCM và lượng tồn của từng mã SKU; kịp thời đẩy nhanh các mã cần giải phóng trước đợt ra sản phẩm mới, giữ ổn định doanh số chuỗi 5 – 8 tỷ/tháng (đạt đỉnh vào các đợt cao điểm Back-to-School, Lễ Tết) với tỷ lệ Ad Spend / Doanh thu (CIR) chỉ 5.0% – 5.8%.</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="project-metrics-row">
-                                <div class="proj-metric-chip">Quy mô chuỗi O2O: <strong>Mở rộng 1 ➔ 3 Showroom (Hà Nội &amp; TP.HCM)</strong></div>
-                                <div class="proj-metric-chip">Kiểm soát CIR: <strong>Ad Spend chỉ 5.0% – 5.8% / Tổng doanh thu 5 – 8 Tỷ/tháng</strong></div>
-                                <div class="proj-metric-chip">Hiệu suất Paid Ads: <strong>ROAS 9x – 11x (Đóng góp 50% – 55% doanh số)</strong></div>
-                            </div>
-                            <div class="project-proof-row">
-                                <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                <a href="https://lapvip.vn/" target="_blank" rel="noopener" class="proj-proof-btn">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Mở Web Lapvip (Hệ thống 3 Showroom) ↗</span>
-                                </a>
-                                <a href="https://www.facebook.com/lapvip.vn" target="_blank" rel="noopener" class="proj-proof-btn secondary">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Xem Fanpage Lapvip ↗</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DỰ ÁN 05 -->
-                    <div class="project-card" data-category="brand-events">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 05</span>
-                                                        <span class="project-category-pill pill-brand">Thương Hiệu &amp; Hội Thảo B2B</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-kna">KNA CERT</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">B2B Brand Guideline</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Chỉ Đạo Xây Dựng Bộ Nhận Diện Thương Hiệu (Brand Guideline) &amp; Đồng Bộ Hệ Thống Sales Kit / POSM B2B Toàn Công Ty</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Doanh nghiệp trước đó chưa có Brand Guideline chính thức, dẫn đến việc thẩm định và phê duyệt thiết kế phụ thuộc nhiều vào cảm tính; mỗi lần thay đổi nhân sự lại phát sinh phong cách rời rạc. Việc thiếu quy định chuẩn về Typography và Color Palette khiến các sản phẩm đầu ra thường xuyên lệch màu giữa ấn phẩm in ấn POSM / Sales Kit (Company Profile, Backdrop, Standee sự kiện) và Digital Assets (Website, Banner Ads, Social Post), làm giảm hình ảnh chuyên nghiệp khi làm việc cùng đối tác B2B.</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Chủ trì xây dựng Design Brief và quản trị Agency thiết kế ban hành Bộ quy chuẩn thương hiệu (Brand Guideline) làm căn cứ nghiệm thu và đồng bộ toàn diện hệ thống ấn phẩm B2B:
-                                                        <br>• <strong>Thiết lập tiêu chuẩn nghiệm thu thống nhất:</strong> Xác định rõ Color System chuẩn (hệ màu in ấn CMYK và màu kỹ thuật số RGB/Hex), cố định quy tắc Typography tiêu đề – nội dung để làm căn cứ đối soát, nghiệm thu từng ấn phẩm trước khi xuất bản.
-                                                        <br>• <strong>Đồng bộ toàn diện hệ thống Brand Touchpoints &amp; Sales Kit:</strong> Rà soát và đồng bộ lại toàn bộ tài liệu in ấn POSM / Sales Kit (Company Profile, Backdrop, Standee sự kiện) đến Digital Assets (Slide Deck Webinar, Social Frame, Banner Ads).
-                                                        <br>• <strong>Đóng gói hệ thống Master Templates:</strong> Đóng gói sẵn kho file mẫu để Team In-house dễ dàng áp dụng theo khung chuẩn có sẵn, rút ngắn thời gian Review &amp; Approval và đảm bảo mọi ấn phẩm đưa ra thị trường đều nhất quán, chuyên nghiệp.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div class="project-metrics-row">
-                                                    <div class="proj-metric-chip">Quản trị chất lượng: <strong>Chuẩn hóa tiêu chí nghiệm thu &amp; duyệt Design</strong></div>
-                                                    <div class="proj-metric-chip">Đồng bộ Sales Kit &amp; POSM: <strong>Company Profile, Slide Deck, Backdrop &amp; Ads</strong></div>
-                                                    <div class="proj-metric-chip">Chuẩn hóa CMYK &amp; RGB: <strong>Xử lý triệt để lỗi lệch màu Print &amp; Digital</strong></div>
-                                                    <div class="proj-metric-chip">Brand Positioning: <strong>Nâng tầm hình ảnh chuyên nghiệp với đối tác B2B</strong></div>
-                                                </div>
-                                                <div class="project-proof-row">
-                                                    <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                                    <a href="https://drive.google.com/file/d/1i758-ZRrPiaOScOJ_0ER_gYrpDM1UXJw/view?usp=sharing" target="_blank" rel="noopener" class="proj-proof-btn">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Mở Bộ Brand Guidelines KNA Cert (Google Drive PDF) ↗</span>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                    <!-- DỰ ÁN 06 -->
-                    <!-- DỰ ÁN 06 -->
-                    <div class="project-card" data-category="seo-geo">
-                        <div>
-                            <div class="project-meta-row">
-                                <div class="project-meta-left">
-                                    <span class="project-num-badge">DỰ ÁN 06</span>
-                                    <span class="project-category-pill pill-seo">Chiến Lược SEO &amp; Hệ Thống Web</span>
-                                </div>
-                                <div class="project-scope-badge">
-                                    <span class="scope-company company-kna">KNA CERT</span>
-                                    <span class="scope-divider">•</span>
-                                    <span class="scope-desc">service ➔ knacert.com.vn</span>
-                                </div>
-                            </div>
-                            <div class="project-title">Chủ Trì Website Migration &amp; Revamp Hệ Thống knacert.com.vn: Chuẩn Hóa Technical SEO, Tối Ưu CRO &amp; Chấm Dứt Phụ Thuộc Outsource</div>
-                            <div class="project-body-blocks">
-                                <div class="project-block-item">
-                                    <span class="project-block-label ch">🎯 Bài toán:</span>
-                                    <span>Hệ thống website cũ (service.knacert.com.vn) xây dựng trên nền tảng code tay đóng kín, đơn vị Outsource cũ dừng hỗ trợ khiến công ty bị động hoàn toàn và tốn kém chi phí mỗi khi cần nâng cấp hay mở trang dịch vụ mới; đồng thời hệ thống tồn đọng nhiều lỗi Technical SEO làm kìm hãm thứ hạng Organic Search.</span>
-                                </div>
-                                <div class="project-block-item">
-                                    <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                    <span>Chủ trì Website Migration toàn diện sang nền tảng CMS WordPress tại website chính thức knacert.com.vn và tái thiết kế UI/UX:
-                                    <br>• <strong>Chấm dứt phụ thuộc Outsource:</strong> Tự chủ 100% CMS WordPress, giúp Team Marketing In-house chủ động tùy biến giao diện, cập nhật Content và triển khai Landing Page chiến dịch tức thì.
-                                    <br>• <strong>Nâng cấp UI/UX B2B &amp; Tối ưu chuyển đổi (CRO):</strong> Thiết kế lại User Flow tra cứu dịch vụ mạch lạc trên Desktop &amp; Mobile, bố trí điểm chạm CTA hợp lý giúp gia tăng Conversion Rate.
-                                    <br>• <strong>Bảo toàn &amp; phát triển tài sản SEO:</strong> Tái cấu trúc cây danh mục dịch vụ khoa học (Topic Cluster/Silo), gỡ sạch lỗi Technical SEO tồn đọng và lập bản đồ chuyển hướng 301 Redirect toàn bộ URL cũ sang hệ thống mới để giữ vững thứ hạng từ khóa.</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="project-metrics-row">
-                                <div class="proj-metric-chip">UI/UX &amp; CRO: <strong>Tối ưu trải nghiệm đa thiết bị &amp; tăng Conversion Rate</strong></div>
-                                <div class="proj-metric-chip">Technical SEO &amp; Migration: <strong>Chuẩn hóa Silo/Cluster &amp; 301 Redirect</strong></div>
-                                <div class="proj-metric-chip">Tự chủ 100% CMS: <strong>Chấm dứt phụ thuộc Outsource, chủ động dựng Landing Page</strong></div>
-                            </div>
-                            <div class="project-proof-row">
-                                <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                <a href="https://knacert.com.vn/" target="_blank" rel="noopener" class="proj-proof-btn">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Mở Web Mới (knacert.com.vn) ↗</span>
-                                </a>
-                                <a href="https://service.knacert.com.vn/" target="_blank" rel="noopener" class="proj-proof-btn secondary">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> <span>Xem Web Cũ (service) ↗</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DỰ ÁN 07 -->
-                    <!-- DỰ ÁN 07 -->
-                                        <div class="project-card" data-category="paid-ads">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 07</span>
-                                                        <span class="project-category-pill pill-paid">Quảng Cáo &amp; Phễu Khách Hàng</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-kna">KNA CERT</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">Lead Magnet &amp; ERP Nurturing</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Xây Dựng Phễu Lead Magnet &amp; Luồng Lead Nurturing Tự Động Trên ERP: Thu Hút 200 – 250 B2B Leads/Tháng</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Dịch vụ chứng nhận B2B có chu kỳ cân nhắc dài. Trong khi kênh Search Ads tập trung thu hút nhóm khách cần làm ngay (Hot Leads / SQL) bàn giao cho Sales, công ty cần thêm phễu Inbound / Lead Magnet chi phí thấp tách biệt nhằm đón đầu cấp Quản lý QA/HSE đang tự rà soát nhà máy (MQL), không làm loãng nguồn Lead ưu tiên của đội ngũ Sales.</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Thiết kế phễu Lead Magnet chuyên ngành kết hợp luồng Lead Nurturing tự động qua hệ thống ERP:
-                                                        <br>• <strong>Phát triển bộ Lead Magnet giải quyết đúng Pain Point nhà máy:</strong> Tổ chức biên soạn "Bộ Checklist Tự Đánh Giá Nhà Máy Trước Kỳ Thẩm Định" (ISO 9001, 14001, WRAP, BSCI, ESG) phục vụ đúng nhu cầu tự rà soát của cấp Quản lý QA/QC, HSE.
-                                                        <br>• <strong>Tối ưu Landing Page &amp; Lead Qualification Form:</strong> Triển khai Landing Page chuyên sâu, thiết kế biểu mẫu thu thập thông tin định danh B2B (Tên, SĐT, Email công ty, Tên doanh nghiệp &amp; Quy mô nhân sự) nhằm tối ưu Conversion Rate và sàng lọc chuẩn tệp MQL.
-                                                        <br>• <strong>Tự động hóa Email Automation &amp; Đồng bộ ERP:</strong> Tự động gửi tài liệu qua Email ngay sau khi Submit Form và đồng bộ dữ liệu về ERP vào luồng Lead Nurturing riêng biệt, giúp chuyển đổi thêm ~5% từ MQL sang hợp đồng thực tế sau 1 – 3 tháng.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div class="project-metrics-row">
-                                                <div class="proj-metric-chip">Sản lượng MQL đầu phễu: <strong>200 – 250 B2B Leads/tháng</strong></div>
-                                                <div class="proj-metric-chip">Lead Qualification: <strong>100% Doanh nghiệp có quy mô &amp; nhu cầu thực</strong></div>
-                                                <div class="proj-metric-chip">Marketing Automation: <strong>Đồng bộ tự động Email &amp; luồng Nurturing trên ERP</strong></div>
-                                                <div class="proj-metric-chip">Lead-to-Deal Conversion: <strong>~5% ký hợp đồng sau 1 – 3 tháng Nurturing</strong></div>
-                                            </div>
-                                        </div>
-
-                    <!-- DỰ ÁN 08 -->
-                    <!-- DỰ ÁN 08 -->
-                                        <div class="project-card" data-category="martech-ai">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 08</span>
-                                                        <span class="project-category-pill pill-martech">AI Agent &amp; Workflow Automation</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-kna">KNA CERT</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">Lark Base ➔ Automation ➔ WordPress</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Tự Động Hóa Workflow Xuất Bản Content-to-CMS &amp; Internal Link SEO (Lark Base ➔ WordPress): Rút Ngắn 75% Thời Gian Đăng Bài Thủ Công</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Khi mở rộng quy mô sản xuất hàng trăm bài viết chuyên môn, việc phối hợp rời rạc qua tin nhắn giữa Content và Design cùng thao tác copy-paste, upload ảnh và chèn link thủ công lên CMS tiêu tốn ~15 phút/bài. Thao tác cơ học này vừa gây lãng phí giờ công nhân sự, vừa khiến hệ thống Internal Link không bám sát cấu trúc Topic Cluster trỏ về các Money Page (trang dịch vụ trọng tâm).</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Thiết lập Digital Workspace tập trung và tự động hóa toàn diện luồng Content-to-CMS qua API/Webhook:
-                                                        <br>• <strong>Liên thông sản xuất tập trung trên Lark Base:</strong> Đưa toàn bộ Workflow từ Outline, Content Writing đến bàn giao Media/Design về một Base chung; nhân sự chủ động hoàn thiện và phân quyền kích hoạt Publish bài viết trực tiếp từ Lark Base.
-                                                        <br>• <strong>Tự động hóa Auto-Publish &amp; On-page SEO:</strong> Thiết lập luồng kết nối tự động: chuẩn hóa cấu trúc Heading (H2, H3), tự động nén và upload ảnh thẳng lên WordPress Media; đồng thời tự động quét Anchor Text chèn Internal Link chuẩn xác theo sơ đồ Topic Cluster.
-                                                        <br>• <strong>Tối ưu hiệu suất &amp; Kiểm soát chất lượng tinh gọn:</strong> Rút ngắn thời gian Publish bài từ 15 phút xuống chỉ còn 2 – 5 phút/bài (đã vận hành ổn định trên 386+ bài viết thực tế), giải phóng thời gian cơ học để nhân sự tập trung sản xuất nội dung chuyên môn sâu.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div class="project-metrics-row">
-                                                    <div class="proj-metric-chip">Tốc độ Publish: <strong>15 phút ➔ 2 – 5 phút/bài (Tiết kiệm 75% thời gian)</strong></div>
-                                                    <div class="proj-metric-chip">On-page SEO: <strong>Tự động quét Anchor Text &amp; chèn Internal Link chuẩn Topic Cluster</strong></div>
-                                                    <div class="proj-metric-chip">Content-to-CMS: <strong>Kích hoạt Publish 1 chạm từ Lark Base sang WordPress</strong></div>
-                                                    <div class="proj-metric-chip">Media Automation: <strong>Tự động nén &amp; đồng bộ ảnh trực tiếp lên CMS</strong></div>
-                                                </div>
-                                                <div class="project-proof-row">
-                                                    <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/lark-base-wordpress-cms.png" data-lightbox-caption="Bảng quản lý 386 bài viết trên Lark Base tích hợp các nút bấm tự động hóa xuất bản trực tiếp lên WordPress (Kiểm tra thử, Đăng bản nháp, Xác nhận Publish)">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem bảng Lark Base tự động xuất bản WordPress thực tế (386 bài)</span>
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                    <!-- DỰ ÁN 09 -->
-                    <!-- DỰ ÁN 09 -->
-                    <div class="project-card" data-category="martech-ai">
-                        <div>
-                            <div class="project-meta-row">
-                                <div class="project-meta-left">
-                                    <span class="project-num-badge">DỰ ÁN 09</span>
-                                    <span class="project-category-pill pill-martech">AI Agent &amp; Tự Động Hóa SOP</span>
-                                </div>
-                                <div class="project-scope-badge">
-                                    <span class="scope-company company-kna">KNA CERT</span>
-                                    <span class="scope-divider">•</span>
-                                    <span class="scope-desc">Google Ads ➔ Bot Telegram ➔ Lark Base</span>
-                                </div>
-                            </div>
-                            <div class="project-title">Triển Khai AI Agent &amp; Bot Automation Giám Sát Search Terms, Duyệt Negative Keywords Hàng Ngày (Google Ads ➔ Telegram ➔ Lark Base)</div>
-                            <div class="project-body-blocks">
-                                <div class="project-block-item">
-                                    <span class="project-block-label ch">🎯 Bài toán:</span>
-                                    <span>Với quy mô chi tiêu Google Ads lớn (300 – 330 triệu/tháng), nền tảng quảng cáo dễ phân phối ngân sách vào các Search Terms sai tệp B2B (tìm tài liệu ôn thi, luận văn, biểu mẫu miễn phí, tuyển dụng...) hoặc các phiên đấu giá CPC tăng đột biến (CPC Spike). Việc nhân sự mở tài khoản Audit thủ công theo tuần thường bị trễ, dễ bỏ sót và thiếu Audit Log minh bạch để bảo vệ ngân sách.</span>
-                                </div>
-                                <div class="project-block-item">
-                                    <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                    <span>Xây dựng hệ thống AI Agent &amp; Workflow Automation khép kín kết nối Google Ads API, Telegram Bot và Lark Base:
-                                    <br>• <strong>Giám sát Search Terms hàng ngày bằng AI Agent:</strong> Tự động quét Search Terms Report hàng ngày từ Google Ads; nhận diện tức thì các từ khóa phát sinh chi phí nhưng không ra Conversion, phiên CPC cao bất thường hoặc chứa tiền tố/hậu tố rác theo bộ Rule lọc.
-                                    <br>• <strong>Real-time Alert &amp; Phê duyệt 1 chạm trên Telegram:</strong> Bot tự động gửi thông báo trực tiếp về nhóm Telegram nội bộ kèm chi phí phát sinh và đề xuất chặn; cấp Quản lý kiểm soát và bấm Approve / Ignore ngay trên điện thoại chỉ trong vài giây.
-                                    <br>• <strong>Đồng bộ Negative Keyword List &amp; Lưu vết Audit Log trên Lark Base:</strong> Mọi từ khóa được duyệt sẽ tự động cập nhật vào Negative Keyword List cấp tài khoản trên Google Ads; đồng thời ghi nhận 100% Audit Log lên Lark Base phục vụ báo cáo quản trị minh bạch.</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="project-metrics-row">
-                                <div class="proj-metric-chip">Real-time Control: <strong>Chặn Search Terms rác &amp; CPC đột biến ngay trong ngày</strong></div>
-                                <div class="proj-metric-chip">Hiệu suất vận hành: <strong>Tiết kiệm 80% thời gian Audit tài khoản thủ công</strong></div>
-                                <div class="proj-metric-chip">Tối ưu Ad Spend: <strong>Ngăn chặn thất thoát 10% – 15% ngân sách lãng phí</strong></div>
-                                <div class="proj-metric-chip">Audit Log minh bạch: <strong>Tự động lưu vết 100% lịch sử chặn trên Lark Base</strong></div>
-                            </div>
-                            <div class="project-proof-row">
-                                <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                <button type="button" class="proj-proof-btn" data-lightbox-src="assets/telegram-bot-negative-keywords.png" data-lightbox-caption="Giao diện Bot Telegram tự động bắt các phiên đấu giá CPC đột biến (150K–180K/click không chuyển đổi) trên landing page chạy Ads và duyệt phủ định 1 chạm, giúp giữ CPC bình quân toàn tài khoản ở mức tối ưu ~13.400 đ">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem giao diện Bot Telegram duyệt phủ định thực tế</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DỰ ÁN 10 -->
-                    <div class="project-card" data-category="martech-ai">
-                                            <div>
-                                                <div class="project-meta-row">
-                                                    <div class="project-meta-left">
-                                                        <span class="project-num-badge">DỰ ÁN 10</span>
-                                                        <span class="project-category-pill pill-martech">AI Agent &amp; Tự Động Hóa SOP</span>
-                                                    </div>
-                                                    <div class="project-scope-badge">
-                                                        <span class="scope-company company-kna">KNA CERT</span>
-                                                        <span class="scope-divider">•</span>
-                                                        <span class="scope-desc">Lark Base SOP &amp; Team Ops (5 nhân sự)</span>
-                                                    </div>
-                                                </div>
-                                                <div class="project-title">Số Hóa Workflow Giao Việc (SOP), Phê Duyệt Creative Assets &amp; Quản Trị KPI Đội Ngũ 5 Nhân Sự Trên Lark Base</div>
-                                                <div class="project-body-blocks">
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ch">🎯 Bài toán:</span>
-                                                        <span>Thay thế cách quản lý rời rạc trên các bảng tính cũ (SharePoint, Google Sheet) dễ gây đứt gãy thông tin giữa các vị trí (Ads, SEO, Content, Design), tắc nghẽn khâu Review / Approval ấn phẩm và thiếu dữ liệu khách quan để đo lường Workload &amp; KPI từng nhân sự.</span>
-                                                    </div>
-                                                    <div class="project-block-item">
-                                                        <span class="project-block-label ac">⚙️ Cách làm:</span>
-                                                        <span>Chuẩn hóa toàn bộ SOP giao việc, Review / Approval Creative Assets và nghiệm thu đầu ra trên Lark Suite &amp; Lark Base; tích hợp Automated Bot nhắc tiến độ và Real-time Dashboard theo dõi Workload theo thời gian thực. Đồng thời đào tạo Team In-house ứng dụng AI hỗ trợ biên tập chuyên môn giúp gia tăng năng suất và tối ưu quỹ lương bộ phận.</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div class="project-metrics-row">
-                                                    <div class="proj-metric-chip">Quản trị Deadline: <strong>Kiểm soát tiến độ 100% tự động qua Lark Bot SOP</strong></div>
-                                                    <div class="proj-metric-chip">Cross-functional Workflow: <strong>Liên thông 5 vị trí In-house trên 1 nền tảng</strong></div>
-                                                    <div class="proj-metric-chip">Performance Dashboard: <strong>Đo lường Workload &amp; nghiệm thu KPI theo Real-time</strong></div>
-                                                </div>
-                                                <div class="project-proof-row">
-                                                    <div class="proof-row-label">Minh chứng thực tế (Bấm để xem):</div>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/lark-workspace-webinar.png" data-lightbox-caption="Không gian quản lý chung 6 phân hệ Phòng Marketing trên Lark Base">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem Lark Base Workspace</span>
-                                                    </button>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/lark-dashboard-tasks.png" data-lightbox-caption="Dashboard theo dõi khối lượng &amp; tiến độ đầu việc nhân sự trên Lark Base (114 Task)">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem Workload &amp; KPI Dashboard</span>
-                                                    </button>
-                                                    <button type="button" class="proj-proof-btn" data-lightbox-src="assets/lark-dashboard-website.png" data-lightbox-caption="Dashboard phối hợp nội dung &amp; hình ảnh Website trên Lark Base">
-                                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> <span>Xem Content &amp; Website Dashboard</span>
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. FOOTER & LIÊN HỆ -->
-    <footer class="footer" id="lien-he">
-        <div class="container">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <h3>NGUYỄN VĂN VƯỢNG</h3>
-                    <div class="footer-role">Marketing Manager</div>
-                </div>
-
-                <div class="footer-contact-box">
-                    <div class="footer-contact-title">Thông Tin Liên Hệ</div>
-                    <ul class="footer-contact-list">
-                        <li>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#38bdf8"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                            <div>Điện thoại / Zalo: <a href="tel:0868772540"><strong>0868.772.540</strong></a></div>
-                        </li>
-                        <li>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#38bdf8"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                            <div>Email: <a href="mailto:vuongnv.upgrade@gmail.com">vuongnv.upgrade@gmail.com</a></div>
-                        </li>
-                        <li>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#38bdf8"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                            <div>Địa chỉ: Định Công, Hoàng Mai, Hà Nội</div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- LIGHTBOX MODAL -->
-    <div class="lightbox-modal" id="lightboxModal">
-        <div class="lightbox-content">
-            <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">&times;</button>
-            <img src="" alt="Chi tiết hình ảnh minh chứng" id="lightboxImg">
-            <div class="lightbox-caption" id="lightboxCaption"></div>
-        </div>
-    </div>
-
-    <!-- JAVASCRIPT -->
-    <script src="script.js"></script>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Văn Vượng | Portfolio Trưởng phòng Marketing</title>
+    <meta name="description" content="Hồ sơ năng lực Nguyễn Văn Vượng – 7 năm làm Marketing (hơn 5 năm quản lý) ở mô hình chuỗi bán lẻ (B2C) và dịch vụ doanh nghiệp (B2B), từng phụ trách ngân sách 300–400 triệu/tháng cùng team in-house 4–5 nhân sự.">
+    <meta property="og:title" content="Nguyễn Văn Vượng | Trưởng phòng Marketing">
+    <meta property="og:description" content="7 năm làm Marketing (hơn 5 năm quản lý) ở cả chuỗi bán lẻ B2C lẫn dịch vụ doanh nghiệp B2B. Quen làm việc trực tiếp với ngân sách 300–400 triệu/tháng, Paid Ads, SEO, team in-house 4–5 nhân sự và theo sát CPL, CIR.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vuong974.github.io/portfolio/">
+    <meta property="og:image" content="https://vuong974.github.io/portfolio/assets/avatar.jpg">
+    <link rel="stylesheet" href="portfolio.css?v=4">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#hero" class="brand-name">Nguyễn Văn Vượng</a>
+                <span class="brand-role">Trưởng phòng Marketing</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#kinh-nghiem" class="nav-link">Kinh nghiệm</a></li>
+                <li><a href="#du-an" class="nav-link">Dự án thực tế</a></li>
+                <li><a href="#lien-he" class="nav-link">Liên hệ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="assets/CV_Nguyen_Van_Vuong_Truong_Phong_Marketing.pdf" download class="btn-nav-cv">Tải CV (PDF)</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+                    <span>☰</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-eyebrow">Trưởng phòng Marketing</div>
+                    <h1 class="hero-title">Nguyễn Văn Vượng</h1>
+                    <p class="hero-intro" style="margin-bottom: 10px;">
+                        7 năm làm Marketing (hơn 5 năm ở vai trò quản lý), đi từ làm chuyên môn đến vận hành phòng Marketing và dẫn dắt đội ngũ qua cả chuỗi bán lẻ lẫn dịch vụ B2B, giúp tôi hiểu rõ vai trò và trách nhiệm của mình trước từng khoản ngân sách, mục tiêu chung của phòng và kết quả bán hàng.
+                    </p>
+                    <p class="hero-intro">
+                        Bước sang giai đoạn mới, tôi vẫn giữ tinh thần cầu tiến, chủ động học hỏi để xây dựng phòng Marketing vận hành bài bản, nhất quán và luôn bám sát mục tiêu kinh doanh. Với những gì đã trải qua, tôi sẵn sàng đồng hành tháo gỡ các bài toán thực tế, giữ kỷ luật triển khai và chịu trách nhiệm cùng tập thể cho hiệu quả chung của doanh nghiệp.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#du-an" class="btn-primary">Xem dự án &amp; số liệu thực tế</a>
+                        <a href="assets/CV_Nguyen_Van_Vuong_Truong_Phong_Marketing.pdf" download class="btn-secondary">Tải CV (PDF)</a>
+                    </div>
+
+                    <div class="hero-contacts">
+                        <div>
+                            <a href="tel:0868772540">0868.772.540</a>
+                            <a href="https://zalo.me/0868772540" target="_blank" rel="noopener" class="zalo-link">(Zalo)</a>
+                        </div>
+                        <div><a href="mailto:vuongnv.upgrade@gmail.com">vuongnv.upgrade@gmail.com</a></div>
+                        <div>Định Công, Hoàng Mai, Hà Nội</div>
+                    </div>
+                </div>
+
+                <div class="hero-photo-wrap">
+                    <img src="assets/avatar.jpg" alt="Nguyễn Văn Vượng" class="hero-photo">
+                </div>
+            </div>
+
+            <div class="facts-bar">
+                <div class="fact-col">
+                    <div class="fact-num">7 năm</div>
+                    <div class="fact-label">Kinh nghiệm làm nghề</div>
+                    <div class="fact-sub">5+ năm ở vai trò quản lý</div>
+                </div>
+                <div class="fact-col">
+                    <div class="fact-num">350–400 triệu</div>
+                    <div class="fact-label">Ngân sách Marketing/tháng</div>
+                    <div class="fact-sub">Bám sát chỉ số CPL, CIR &amp; ROAS</div>
+                </div>
+                <div class="fact-col">
+                    <div class="fact-num">5 nhân sự</div>
+                    <div class="fact-label">Đội ngũ in-house hiện tại</div>
+                    <div class="fact-sub">Ads, SEO, Content, Design</div>
+                </div>
+                <div class="fact-col">
+                    <div class="fact-num">B2B &amp; Bán lẻ</div>
+                    <div class="fact-label">Hai mô hình đã làm qua</div>
+                    <div class="fact-sub">Dịch vụ doanh nghiệp &amp; chuỗi 4 showroom</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. QUÁ TRÌNH LÀM VIỆC -->
+    <section class="section" id="kinh-nghiem" style="padding-top: 36px;">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-kicker">Quá trình làm việc</div>
+                <h2 class="section-title">Hai đơn vị gắn bó chính: vai trò, quy mô và kết quả thực tế</h2>
+                <p class="section-lead">
+                    Tổng quan bối cảnh kinh doanh, phạm vi phụ trách và những chỉ số thực tế tại hai doanh nghiệp tôi gắn bó trong 7 năm qua.
+                </p>
+            </div>
+
+            <div class="companies-grid">
+                <div class="company-card">
+                    <div>
+                        <div class="company-model">Dịch vụ doanh nghiệp B2B</div>
+                        <h3 class="company-title">KNA CERT (Công ty TNHH Chứng nhận KNA)</h3>
+                        <div class="company-role-line">Phó phòng Marketing (Phụ trách phòng Marketing) · <span>08/2024 – Hiện tại</span></div>
+                        <ul class="clean-list compact company-list">
+                            <li><strong>Phụ trách phòng Marketing:</strong> Làm việc trực tiếp với Ban Giám đốc, theo dõi ngân sách và sắp xếp công việc cho team in-house 5 nhân sự.</li>
+                            <li><strong>Cải thiện và mở thêm kênh:</strong> Xử lý lại tài khoản Google Ads, cùng khối chuyên môn mở chuỗi hội thảo B2B (ESG, EUDR, ISO...) và phễu tặng tài liệu chuyên môn để thu hút, nuôi dưỡng khách hàng doanh nghiệp.</li>
+                            <li><strong>Làm gọn nền tảng nội bộ:</strong> Hoàn thiện Brand Guideline, chuyển website sang WordPress và gom việc giao nhận của nhóm lên Lark Base.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="company-stats">
+                            <div>
+                                <div class="cstat-val">350–400 triệu</div>
+                                <div class="cstat-lbl">Ngân sách Marketing/tháng</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">600–700 lead</div>
+                                <div class="cstat-lbl">Tổng đa kênh/tháng (400–500 từ Ads)</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">15%–18% CIR</div>
+                                <div class="cstat-lbl">Đóng góp 40–50 hợp đồng mới/tháng</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">5 nhân sự</div>
+                                <div class="cstat-lbl">Team in-house (Ads, SEO, Content, Design)</div>
+                            </div>
+                        </div>
+                        <a href="#bai-toan-kna" class="company-jump-link">Xem chi tiết bài toán KNA CERT ↓</a>
+                    </div>
+                </div>
+
+                <div class="company-card">
+                    <div>
+                        <div class="company-model">Chuỗi bán lẻ B2C (O2O)</div>
+                        <h3 class="company-title">Lapvip (Công ty TNHH LPL Việt Nam)</h3>
+                        <div class="company-role-line">Quản lý Marketing · <span>10/2019 – 08/2024 (bổ nhiệm từ 10/2020)</span></div>
+                        <ul class="clean-list compact company-list">
+                            <li><strong>Gắn bó từ chuyên viên lên quản lý:</strong> Làm việc gần 5 năm, bắt đầu từ vị trí Chuyên viên Marketing rồi được giao phụ trách nhóm 4 nhân sự sau 1 năm.</li>
+                            <li><strong>Phụ trách Paid Ads &amp; SEO:</strong> Đồng hành cùng công ty trong giai đoạn mở từ 1 lên 4 showroom (HN &amp; TP.HCM) ở phân khúc laptop cao cấp.</li>
+                            <li><strong>Theo sát chi phí &amp; tồn kho:</strong> Bám tình hình hàng tồn ở từng điểm bán để xoay ngân sách đẩy hàng kịp vòng đời, giữ tỷ lệ CIR trong mức công ty cho phép.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="company-stats">
+                            <div>
+                                <div class="cstat-val">5–8 tỷ/tháng</div>
+                                <div class="cstat-lbl">Doanh số duy trì toàn chuỗi</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">5,0%–5,8% CIR</div>
+                                <div class="cstat-lbl">Chi phí quảng cáo (~300 triệu/tháng)</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">25%–30%</div>
+                                <div class="cstat-lbl">Doanh số từ SEO (Paid Ads 50%–55%)</div>
+                            </div>
+                            <div>
+                                <div class="cstat-val">1 lên 4 showroom</div>
+                                <div class="cstat-lbl">Mở rộng HN &amp; TP.HCM · Team 4 người</div>
+                            </div>
+                        </div>
+                        <a href="#bai-toan-lapvip" class="company-jump-link">Xem chi tiết bài toán Lapvip ↓</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. HAI BÀI TOÁN QUẢN TRỊ THỰC TẾ -->
+    <section class="section section-white" id="du-an">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-kicker">Dự án &amp; Minh chứng thực tế</div>
+                <h2 class="section-title">Hai bài toán quản trị thực tế đã trực tiếp phụ trách</h2>
+                <p class="section-lead">
+                    Tổ chức theo từng doanh nghiệp thay vì từng kênh rời lẻ, tập trung vào cách giải bài toán ngân sách, đội ngũ, thương hiệu và nguồn khách dài hạn. Bấm vào từng ảnh để xem chi tiết số liệu.
+                </p>
+            </div>
+
+            <div class="master-case-list">
+
+                <!-- BÀI TOÁN 01: KNA CERT -->
+                <article class="master-case" id="bai-toan-kna">
+                    <div class="master-case-header">
+                        <div class="master-case-meta">
+                            <span class="master-case-badge">Bài toán 01</span>
+                            <span class="case-company">KNA CERT</span>
+                            <span class="case-sep">/</span>
+                            <span>Dịch vụ doanh nghiệp B2B</span>
+                            <span class="case-sep">/</span>
+                            <span>08/2024 – Hiện tại</span>
+                        </div>
+                        <h3 class="master-case-title">Tiếp nhận, chuẩn hóa phòng Marketing 5 nhân sự và mở rộng nguồn khách B2B</h3>
+                        <div class="master-case-context">
+                            <strong>Bối cảnh khi tiếp nhận (08/2024):</strong> Phòng Marketing chưa có quy chuẩn thương hiệu và quy trình vận hành chung; ngân sách quảng cáo bị kẹt quanh ~100 triệu/tháng với CPL 1–1,29 triệu/lead do đo lường lệch tệp và cấu trúc chiến dịch chưa tối ưu; website cũ trên nền tảng đóng tồn đọng nhiều lỗi Technical SEO, không còn đơn vị hỗ trợ và chưa có kênh tạo niềm tin cho các hợp đồng B2B giá trị lớn.
+                        </div>
+                        <div class="master-case-kpis">
+                            <div>
+                                <div class="mkpi-val">350–400 triệu</div>
+                                <div class="mkpi-lbl">Ngân sách Marketing/tháng</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">600–700 lead</div>
+                                <div class="mkpi-lbl">Tổng đa kênh/tháng (400–500 từ Ads)</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">15%–18% CIR</div>
+                                <div class="mkpi-lbl">Đóng góp 40–50 hợp đồng mới/tháng</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">5 nhân sự</div>
+                                <div class="mkpi-lbl">Đội ngũ in-house vận hành ổn định</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pillar-list">
+                        <!-- KNA TRỤ CỘT 1 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 01 · Ngân sách &amp; Nguồn khách chính</div>
+                                <h4 class="pillar-title">Thiết lập lại đo lường và tái cấu trúc chiến dịch để mở rộng ngân sách gấp 3 lần, giảm một nửa chi phí/khách</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Thiết lập lại gốc dữ liệu đo lường:</strong> Cài đặt lại hệ thống đo lường và chuyển đổi nâng cao (Enhanced Conversions), tách riêng nhóm tải tài liệu miễn phí khỏi khách đăng ký tư vấn; theo dõi chính xác từng lead mang về từ chiến dịch nào, nhóm dịch vụ nào để hệ thống học đúng tệp và có căn cứ đánh giá hiệu quả từng mảng.</li>
+                                            <li><strong>Cấu trúc lại hệ thống chiến dịch:</strong> Tách nhóm chiến dịch theo từng nhu cầu thực tế của doanh nghiệp thay vì chỉ chạy tập trung vào nhóm từ khóa dịch vụ; mở rộng bộ từ khóa kết hợp chiến lược giá thầu thông minh (Smart Bidding) và triển khai thêm một số chiến dịch Performance Max (PMax), Demand Gen để gia tăng nguồn lead, tạo nền tảng tăng ngân sách ổn định.</li>
+                                            <li><strong>Mở rộng ngân sách &amp; sản lượng lead có kiểm soát:</strong> Trên nền cấu trúc chiến dịch mới và dữ liệu đo lường sạch, dồn nguồn lực vào các tiêu chuẩn xuất khẩu có sức mua tốt; đề xuất Ban Giám đốc nâng dần ngân sách từ 103 triệu lên 300–330 triệu/tháng, mở rộng sản lượng lên 400–500 lead/tháng mà vẫn hạ CPL xuống gần một nửa.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-val">500–600 nghìn</span>
+                                        <span class="result-lbl">CPL thực tế (giảm ~50%)</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">400–500 lead/tháng</span>
+                                        <span class="result-lbl">Từ Paid Ads (tăng từ 100–150)</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">300–330 triệu</span>
+                                        <span class="result-lbl">Ngân sách Ads vận hành ổn định</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="proof-frame">
+                                    <img
+                                        src="assets/google-ads-kna-before.png"
+                                        alt="Báo cáo Google Ads KNA Cert thời điểm tiếp nhận tháng 8/2024"
+                                        class="zoomable-img"
+                                        data-caption="Báo cáo Google Ads KNA Cert thời điểm tiếp nhận (Tháng 8/2024): chi tiêu 103 triệu, sản lượng 100–150 lead/tháng, CPL bị đẩy lên 1–1,29 triệu/lead."
+                                    >
+                                    <div class="proof-caption">
+                                        <span class="proof-caption-left"><span class="proof-tag before">Trước</span><span>T8/2024 · chi 103 triệu</span></span>
+                                        <span class="proof-zoom-hint">Phóng to</span>
+                                    </div>
+                                </div>
+
+                                <div class="proof-frame">
+                                    <img
+                                        src="assets/google-ads-kna-after.png"
+                                        alt="Báo cáo Google Ads KNA Cert tháng 3/2026"
+                                        class="zoomable-img"
+                                        data-caption="Báo cáo Google Ads KNA Cert sau khi tối ưu (Tháng 3/2026): chi tiêu 325 triệu, mang về 400–500 lead chất lượng nhờ đo lường chuyển đổi nâng cao và tái cấu trúc chiến dịch, chi phí thực tế 500–600 nghìn/lead."
+                                    >
+                                    <div class="proof-caption">
+                                        <span class="proof-caption-left"><span class="proof-tag after">Sau tối ưu</span><span>T3/2026 · chi 325 triệu</span></span>
+                                        <span class="proof-zoom-hint">Phóng to</span>
+                                    </div>
+                                </div>
+
+                                <div class="compare-panel">
+                                    <div class="compare-panel-head">Đối chiếu Trước → Sau tối ưu</div>
+                                    <div class="compare-rows">
+                                        <div class="compare-row">
+                                            <span>Ngân sách Google Ads</span>
+                                            <strong><span class="compare-old">103 triệu</span><span class="compare-arrow">→</span>325 triệu/tháng</strong>
+                                        </div>
+                                        <div class="compare-row">
+                                            <span>Sản lượng Paid Ads</span>
+                                            <strong><span class="compare-old">100–150</span><span class="compare-arrow">→</span>400–500 lead/tháng</strong>
+                                        </div>
+                                        <div class="compare-row">
+                                            <span>Chi phí / Lead (CPL)</span>
+                                            <strong><span class="compare-old">1–1,29 triệu</span><span class="compare-arrow">→</span>500–600 nghìn</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- KNA TRỤ CỘT 2 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 02 · Kênh chuyên môn &amp; Nuôi dưỡng khách B2B</div>
+                                <h4 class="pillar-title">Mở chuỗi Webinar B2B định kỳ và phễu tặng tài liệu chuyên môn cho các hợp đồng giá trị lớn</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Chuỗi hội thảo chuyên ngành định kỳ:</strong> Cùng đội ngũ chuyên gia tổ chức đều 2–4 hội thảo/tháng xoay quanh các vướng mắc kiểm xưởng thực tế (ESG, EUDR, ISO, BSCI, SMETA), thu hút đúng tệp quản lý và chủ nhà máy có nhu cầu.</li>
+                                            <li><strong>Chuyển tiếp nhu cầu tư vấn sau hội thảo:</strong> Lọc nhóm nhà máy có lịch kiểm xưởng gần sau mỗi buổi hội thảo để phối hợp cùng đội ngũ kinh doanh liên hệ tư vấn tiếp.</li>
+                                            <li><strong>Phễu tặng tài liệu chuyên môn (Lead Magnet):</strong> Phối hợp cùng bộ phận chuyên môn biên soạn bộ checklist giúp doanh nghiệp tự rà soát mức độ đáp ứng tiêu chuẩn (ISO, WRAP, BSCI, ESG) và đặt form đăng ký tải miễn phí có phân loại ngành hàng, tiêu chuẩn quan tâm.</li>
+                                            <li><strong>Theo dõi nguồn lead trên ERP &amp; nuôi dưỡng qua Email Marketing:</strong> Gắn nguồn và theo dõi toàn bộ lead từ phễu đổ về hệ thống ERP riêng của bộ phận kinh doanh; song song triển khai các hoạt động Email Marketing nuôi dưỡng định kỳ nhằm giữ kết nối và hỗ trợ Sales từng bước chuyển đổi thành hợp đồng sau 1–3 tháng.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-val">200–300 đăng ký</span>
+                                        <span class="result-lbl">Quản lý nhà máy mỗi kỳ Webinar</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">2–4 hội thảo/tháng</span>
+                                        <span class="result-lbl">Tổ chức định kỳ cùng chuyên gia</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">200–250 DN/tháng</span>
+                                        <span class="result-lbl">Tải tài liệu chuyên môn &amp; nuôi dưỡng</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="proof-frame">
+                                    <img
+                                        src="assets/lark-workspace-webinar.png"
+                                        alt="Bảng theo dõi chuỗi Webinar B2B của KNA Cert trên Lark Base"
+                                        class="zoomable-img"
+                                        data-caption="Bảng quản lý chuỗi Webinar B2B thực tế trên Lark Base (theo dõi chủ đề, diễn giả, ngày tổ chức, landing page và danh sách đăng ký)."
+                                    >
+                                    <div class="proof-caption">
+                                        <span class="proof-caption-left"><span class="proof-tag after">Lark Base</span><span>Quản lý chuỗi Webinar thực tế</span></span>
+                                        <span class="proof-zoom-hint">Phóng to</span>
+                                    </div>
+                                </div>
+
+                                <div class="compare-panel">
+                                    <div class="compare-panel-head">Thông số vận hành Webinar &amp; Phễu tài liệu B2B</div>
+                                    <div class="compare-rows">
+                                        <div class="compare-row">
+                                            <span>Tần suất tổ chức</span>
+                                            <strong>2–4 hội thảo/tháng</strong>
+                                        </div>
+                                        <div class="compare-row">
+                                            <span>Đối tượng tham dự</span>
+                                            <strong>Quản lý, chủ nhà máy B2B</strong>
+                                        </div>
+                                        <div class="compare-row">
+                                            <span>Nhóm tiêu chuẩn</span>
+                                            <strong>ESG, EUDR, ISO, BSCI, SMETA</strong>
+                                        </div>
+                                        <div class="compare-row">
+                                            <span>Phễu tài liệu chuyên môn</span>
+                                            <strong>200–250 DN tải/tháng · ERP Sales &amp; Email Marketing</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- KNA TRỤ CỘT 3 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 03 · Chuyển đổi nền tảng Website</div>
+                                <h4 class="pillar-title">Chuyển đổi website sang WordPress để xử lý gốc lỗi Technical SEO, nâng cấp giao diện và tăng tỷ lệ chuyển đổi</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Xử lý nút thắt Technical SEO &amp; nền tảng cũ:</strong> Website cũ (<em>service.knacert.com.vn</em>) chạy trên nền tảng đóng, không còn đơn vị hỗ trợ kỹ thuật và tồn đọng nhiều lỗi Technical SEO kìm hãm trực tiếp sự phát triển, tăng trưởng của website. Từ thực trạng đó, tôi đề xuất và cùng đội ngũ chuyển đổi toàn bộ hệ thống dữ liệu sang nền tảng WordPress tại <em>knacert.com.vn</em>.</li>
+                                            <li><strong>Nâng cấp giao diện, trải nghiệm người dùng &amp; chuyển đổi:</strong> Thiết kế lại giao diện mới, quy hoạch lại danh mục dịch vụ theo từng nhóm tiêu chuẩn rõ ràng trên cả máy tính lẫn điện thoại; đồng thời tối ưu hành trình tìm hiểu dịch vụ và vị trí đặt biểu mẫu tư vấn nhằm cải thiện trải nghiệm người dùng (UX) và tăng tỷ lệ chuyển đổi.</li>
+                                            <li><strong>Bảo toàn thứ hạng SEO &amp; tự chủ vận hành:</strong> Chuẩn hóa lại nền tảng kỹ thuật SEO, rà soát và cài đặt chuyển hướng 301 Redirect cho toàn bộ đường dẫn cũ để giữ ổn định thứ hạng khi chuyển đổi; đội ngũ trong phòng chủ động quản trị CMS, cập nhật nội dung và mở rộng các trang dịch vụ thay vì phụ thuộc đơn vị ngoài.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results two-items">
+                                    <div class="result-item">
+                                        <span class="result-val">Xử lý gốc Technical SEO</span>
+                                        <span class="result-lbl">Tháo nút thắt tăng trưởng &amp; 301 Redirect an toàn</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">Nâng cấp UX/UI &amp; chuyển đổi</span>
+                                        <span class="result-lbl">Chủ động quản trị CMS · tối ưu trải nghiệm B2B</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="proof-pair">
+                                    <div class="proof-frame compact-web">
+                                        <img
+                                            src="assets/kna-web-new.png"
+                                            alt="Giao diện website mới knacert.com.vn trên WordPress"
+                                            class="zoomable-img"
+                                            data-caption="Giao diện website mới knacert.com.vn sau khi chuyển đổi sang WordPress, xử lý nền tảng Technical SEO, nâng cấp trải nghiệm người dùng và tối ưu biểu mẫu nhận tư vấn."
+                                        >
+                                        <div class="proof-caption">
+                                            <span class="proof-caption-left"><span class="proof-tag after">Web mới</span><span>WordPress · knacert.com.vn</span></span>
+                                            <span class="proof-zoom-hint">Phóng to</span>
+                                        </div>
+                                    </div>
+                                    <div class="proof-links">
+                                        <a href="https://knacert.com.vn/" target="_blank" rel="noopener" class="proof-btn">Mở web mới (knacert.com.vn) ↗</a>
+                                    </div>
+                                </div>
+
+                                <div class="proof-pair">
+                                    <div class="proof-frame compact-web">
+                                        <img
+                                            src="assets/kna-web-old.png?v=2"
+                                            alt="Giao diện hệ thống cũ service.knacert.com.vn"
+                                            class="zoomable-img"
+                                            data-caption="Giao diện hệ thống cũ service.knacert.com.vn trước khi chuyển đổi sang WordPress."
+                                        >
+                                        <div class="proof-caption">
+                                            <span class="proof-caption-left"><span class="proof-tag before">Web cũ</span><span>Nền tảng cũ · service.knacert.com.vn</span></span>
+                                            <span class="proof-zoom-hint">Phóng to</span>
+                                        </div>
+                                    </div>
+                                    <div class="proof-links">
+                                        <a href="https://service.knacert.com.vn/" target="_blank" rel="noopener" class="proof-btn">Mở web cũ (service.knacert.com.vn) ↗</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- KNA TRỤ CỘT 4 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 04 · Chuẩn hóa Thương hiệu &amp; Sales Kit</div>
+                                <h4 class="pillar-title">Xây dựng Brand Guideline cùng Agency để chuẩn hóa nhận diện, thay thế cách duyệt cảm tính và đồng bộ tài liệu B2B</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Giải bài toán thiếu quy chuẩn &amp; duyệt ấn phẩm theo cảm tính:</strong> Trước đó công ty chưa có quy chuẩn nhận diện thương hiệu cụ thể khiến hình ảnh giữa các kênh thiếu nhất quán, còn việc duyệt ấn phẩm chủ yếu dựa vào cảm tính nên dễ phát sinh nhiều vòng chỉnh sửa. Tôi trực tiếp xác định phạm vi hạng mục, lập brief, theo dõi tiến độ và nghiệm thu cùng Agency để hoàn thiện bộ Brand Guideline bài bản (logo, hệ màu CMYK/RGB, typography và quy tắc ứng dụng).</li>
+                                            <li><strong>Đồng bộ bộ Sales Kit &amp; ấn phẩm truyền thông:</strong> Áp dụng quy chuẩn thương hiệu mới lên toàn bộ điểm chạm khách hàng doanh nghiệp gồm hồ sơ năng lực, tài liệu giới thiệu dịch vụ, slide hội thảo, backdrop sự kiện và hệ thống banner quảng cáo.</li>
+                                            <li><strong>Thiết lập tiêu chuẩn duyệt thiết kế rõ ràng:</strong> Xây dựng thư viện mẫu chuẩn cho đội ngũ Design và bộ phận kinh doanh dùng chung, chuyển việc đánh giá – duyệt ấn phẩm từ cảm tính sang tiêu chí cụ thể, giúp rút ngắn thời gian duyệt và nâng sự chuyên nghiệp khi làm việc với đối tác B2B.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results two-items">
+                                    <div class="result-item">
+                                        <span class="result-val">Đồng bộ toàn công ty</span>
+                                        <span class="result-lbl">Brand Guideline, Sales Kit &amp; ấn phẩm sự kiện</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">Duyệt theo chuẩn, bỏ cảm tính</span>
+                                        <span class="result-lbl">Rút ngắn vòng sửa giữa Marketing &amp; Sales</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="retail-panel">
+                                    <div class="retail-panel-head">Hạng mục chuẩn hóa Thương hiệu &amp; Sales Kit</div>
+                                    <div class="retail-rows">
+                                        <div class="retail-row">
+                                            <span>Bài toán ban đầu</span>
+                                            <strong>Thiếu quy chuẩn nhận diện · duyệt ấn phẩm theo cảm tính</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Vai trò phụ trách</span>
+                                            <strong>Lập brief, điều phối &amp; nghiệm thu Agency</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Quy chuẩn cốt lõi</span>
+                                            <strong>Logo, hệ màu CMYK/RGB, Typography</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Bộ tài liệu bán hàng</span>
+                                            <strong>Hồ sơ năng lực, slide hội thảo, tài liệu dịch vụ</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Ấn phẩm truyền thông</span>
+                                            <strong>Banner Ads, backdrop sự kiện, mẫu thiết kế chuẩn</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="proof-links">
+                                    <a href="https://drive.google.com/file/d/1i758-ZRrPiaOScOJ_0ER_gYrpDM1UXJw/view?usp=sharing" target="_blank" rel="noopener" class="proof-btn">Xem đầy đủ Brand Guideline (PDF) ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- KNA TRỤ CỘT 5: ĐỘI NGŨ & TỰ ĐỘNG HÓA NỘI BỘ -->
+                    <div class="ops-footer-box">
+                        <div class="pillar-num">Trụ cột 05 · Quản trị đội ngũ &amp; Vận hành nội bộ</div>
+                        <h4 class="pillar-title" style="margin-bottom: 4px;">Tổ chức đội ngũ 5 nhân sự trên Lark Base và ứng dụng tự động hóa giảm thao tác lặp lại</h4>
+                        <div class="ops-two-col">
+                            <div class="ops-mini-card">
+                                <div>
+                                    <h4>Gom giao việc, theo dõi tiến độ và tự động tổng hợp báo cáo trên Lark Base</h4>
+                                    <ul class="clean-list compact">
+                                        <li><strong>Vấn đề:</strong> Trước đây mỗi nhân sự (Ads, SEO, Content, Design) làm việc trên một file riêng rời rạc nên rất khó theo dõi tiến độ tổng thể và dễ sót đầu việc; đến cuối tuần, cuối tháng nhân sự lại mất nhiều thời gian ngồi tổng hợp lại dữ liệu để làm báo cáo thủ công.</li>
+                                        <li><strong>Cách làm:</strong> Đưa toàn bộ đầu việc, quy trình duyệt ấn phẩm và nhắc hạn tự động về một không gian làm việc chung trên Lark Base; tiến độ từng hạng mục được cập nhật trực tiếp và tự động tổng hợp lên Dashboard, giúp kiểm soát rõ khối lượng công việc của từng vị trí và giảm hẳn thời gian làm báo cáo tuần, tháng.</li>
+                                    </ul>
+                                </div>
+                                <div class="ops-mini-footer">
+                                    <span class="secondary-metric">Liên thông 5 vị trí trên 1 hệ thống · theo dõi tiến độ &amp; báo cáo trực tiếp</span>
+                                    <div class="proof-links">
+                                        <button type="button" class="proof-btn proj-proof-btn" data-lightbox-src="assets/lark-dashboard-tasks.png" data-lightbox-caption="Dashboard theo dõi khối lượng công việc và tiến độ nhân sự phòng Marketing trên Lark Base (114 đầu việc).">Xem bảng Task</button>
+                                        <button type="button" class="proof-btn proj-proof-btn" data-lightbox-src="assets/lark-dashboard-website.png" data-lightbox-caption="Bảng điều phối nội dung và hình ảnh website giữa nhóm Content và Design trên Lark Base.">Xem bảng Website</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ops-mini-card">
+                                <div>
+                                    <h4>Tự động hóa xuất bản bài viết &amp; cảnh báo chi phí quảng cáo</h4>
+                                    <ul class="clean-list compact">
+                                        <li><strong>Xuất bản bài Lark Base – WordPress:</strong> Tự chuẩn hóa heading, nén ảnh và gắn link nội bộ ngay từ bảng quản lý, rút thời gian đăng từ 15 phút xuống 2–5 phút/bài (~75% thời gian · 386+ bài).</li>
+                                        <li><strong>Cảnh báo chi phí Ads qua Telegram:</strong> Gửi cảnh báo từ khóa sai tệp B2B hoặc click giá cao bất thường ngay trong ngày để duyệt phủ định trên điện thoại, hạn chế 10%–15% thất thoát ngân sách và giảm ~80% thời gian rà thủ công.</li>
+                                    </ul>
+                                </div>
+                                <div class="ops-mini-footer">
+                                    <span class="secondary-metric">Tiết kiệm ~75% thời gian đăng bài · Hạn chế 10%–15% thất thoát Ads</span>
+                                    <div class="proof-links">
+                                        <button type="button" class="proof-btn proj-proof-btn" data-lightbox-src="assets/lark-base-wordpress-cms.png" data-lightbox-caption="Bảng quản lý 386 bài viết trên Lark Base tích hợp nút kiểm tra, đăng nháp và xuất bản trực tiếp lên WordPress.">Xem luồng 386 bài</button>
+                                        <button type="button" class="proof-btn proj-proof-btn" data-lightbox-src="assets/telegram-bot-negative-keywords.png" data-lightbox-caption="Bot Telegram gửi cảnh báo các truy vấn có CPC tăng đột biến (150–180 nghìn/click không chuyển đổi) kèm nút duyệt phủ định nhanh ngay trên điện thoại.">Xem cảnh báo Ads</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BÀI TOÁN 02: LAPVIP -->
+                <article class="master-case" id="bai-toan-lapvip">
+                    <div class="master-case-header">
+                        <div class="master-case-meta">
+                            <span class="master-case-badge">Bài toán 02</span>
+                            <span class="case-company">Lapvip</span>
+                            <span class="case-sep">/</span>
+                            <span>Chuỗi bán lẻ B2C (O2O)</span>
+                            <span class="case-sep">/</span>
+                            <span>10/2019 – 08/2024 (Quản lý từ 10/2020)</span>
+                        </div>
+                        <h3 class="master-case-title">Xây bộ máy Marketing 4 nhân sự đồng hành mở chuỗi từ 1 lên 4 showroom</h3>
+                        <div class="master-case-context">
+                            <strong>Bối cảnh bài toán chuỗi bán lẻ:</strong> Khi công ty mở từ 1 lên 4 showroom (HN &amp; TP.HCM) kèm bán giao tỉnh ở phân khúc laptop cao cấp 22–28 triệu/máy, chi phí cố định và vốn đọng tồn kho tăng rõ rệt trong khi biên lợi nhuận mỏng và máy rớt giá nhanh nếu tồn lâu. Bài toán đặt ra là vừa giữ chặt CIR theo vòng quay hàng, vừa xây kênh tự nhiên để giảm phụ thuộc vào quảng cáo.
+                        </div>
+                        <div class="master-case-kpis">
+                            <div>
+                                <div class="mkpi-val">5–8 tỷ/tháng</div>
+                                <div class="mkpi-lbl">Doanh số ổn định toàn chuỗi</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">5,0%–5,8% CIR</div>
+                                <div class="mkpi-lbl">Ngân sách ~300 triệu/tháng</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">25%–30%</div>
+                                <div class="mkpi-lbl">Doanh số từ kênh SEO tự nhiên</div>
+                            </div>
+                            <div>
+                                <div class="mkpi-val">1 lên 4 showroom</div>
+                                <div class="mkpi-lbl">HN &amp; TP.HCM · Team 4 nhân sự</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pillar-list">
+                        <!-- LAPVIP TRỤ CỘT 1 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 01 · Quản trị ngân sách, tồn kho &amp; Đội ngũ</div>
+                                <h4 class="pillar-title">Quản trị ngân sách ~300 triệu/tháng bám sát tồn kho và dẫn dắt team 4 người</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Phân bổ ngân sách theo định mức CIR:</strong> Lập kế hoạch và tối ưu ngân sách ~300 triệu/tháng cho cả 4 showroom lẫn đơn giao tỉnh, giữ hiệu suất Paid Ads đạt ROAS 9x–11x (50%–55% doanh số).</li>
+                                            <li><strong>Điều tiết theo tồn kho &amp; mùa vụ:</strong> Thường xuyên trao đổi với quản lý điểm bán để xoay ngân sách, đẩy nội dung giải phóng các mã máy cần bán sớm trước đợt ra mẫu mới, nhất là dịp Tựu trường, Black Friday, Lễ Tết.</li>
+                                            <li><strong>Dẫn dắt đội ngũ 4 nhân sự &amp; xây kênh Video bán hàng:</strong> Cùng đội Content, Design, Video duy trì đều bài tư vấn và xây kênh YouTube review, test máy thực tế từ 0 lên ~4.000 người đăng ký, giúp khách hàng (đặc biệt khách giao tỉnh) dễ kiểm chứng sản phẩm trước khi ghé showroom hoặc chốt đơn.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-val">5–8 tỷ/tháng</span>
+                                        <span class="result-lbl">Doanh số ổn định toàn chuỗi</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">5,0%–5,8%</span>
+                                        <span class="result-lbl">Chi phí quảng cáo / Doanh thu</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">70%–80%</span>
+                                        <span class="result-lbl">Tỷ lệ khách đến showroom chốt máy</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="retail-panel">
+                                    <div class="retail-panel-head">Tổng quan vận hành chuỗi Lapvip (2020–2024)</div>
+                                    <div class="retail-rows">
+                                        <div class="retail-row">
+                                            <span>Quy mô điểm bán</span>
+                                            <strong>1 lên 4 showroom (HN &amp; TP.HCM)</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Phạm vi phục vụ</span>
+                                            <strong>Tại showroom &amp; Đơn giao tỉnh</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Giá trị đơn trung bình</span>
+                                            <strong>22 – 28 triệu/máy</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Ngân sách Marketing</span>
+                                            <strong>~300 triệu/tháng</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Hiệu suất Paid Ads</span>
+                                            <strong>ROAS 9x–11x (50%–55% doanh số)</strong>
+                                        </div>
+                                        <div class="retail-row">
+                                            <span>Quy mô team trực tiếp</span>
+                                            <strong>4 nhân sự (Content, Design, Video)</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="proof-links">
+                                    <a href="https://lapvip.vn/" target="_blank" rel="noopener" class="proof-btn">Xem website lapvip.vn ↗</a>
+                                    <a href="https://www.facebook.com/lapvip.vn" target="_blank" rel="noopener" class="proof-btn">Xem Fanpage Lapvip ↗</a>
+                                    <a href="https://www.youtube.com/@lapvip9620" target="_blank" rel="noopener" class="proof-btn">Xem kênh YouTube Lapvip ↗</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LAPVIP TRỤ CỘT 2 -->
+                        <div class="pillar-row">
+                            <div>
+                                <div class="pillar-num">Trụ cột 02 · Kênh tự nhiên dài hạn (SEO)</div>
+                                <h4 class="pillar-title">Xây dựng kênh SEO từ giai đoạn đầu làm website, đạt đỉnh 27.100 traffic/tháng và đóng góp 25%–30% doanh số</h4>
+                                <div class="case-narrative">
+                                    <div>
+                                        <div class="case-action-label">Quyết định &amp; cách triển khai</div>
+                                        <ul class="clean-list">
+                                            <li><strong>Khởi tạo từ giai đoạn đầu làm website:</strong> Xuất phát từ con số 0 khi <em>lapvip.vn</em> mới phát triển, định hướng đầu tư SEO song song Paid Ads theo thói quen khách mua laptop thường tìm thẳng tên máy, cấu hình trên Google.</li>
+                                            <li><strong>Tổ chức cấu trúc web theo thói quen mua:</strong> Quy hoạch danh mục theo <em>Thương hiệu → Dòng máy → Cấu hình</em>, cải thiện tốc độ, hiển thị rõ giá/tình trạng hàng trên Google và xử lý trùng lặp giữa các mã cấu hình gần giống nhau.</li>
+                                            <li><strong>Chuẩn hóa Content theo nhu cầu mua thực tế:</strong> Xây khung viết chuẩn cho đội Content làm đồng bộ trang sản phẩm đón máy sắp về kho và bài đánh giá, so sánh thực tế để dễ lên Top và kéo khách về showroom.</li>
+                                            <li><strong>Tạo nguồn khách bền vững:</strong> Đưa nhiều dòng máy chủ lực (Dell Precision, Razer Blade, Lenovo, Samsung...) vào Top 1–5 Google, giúp giảm phụ thuộc quảng cáo và giữ CIR toàn chuỗi ở mức 5,0%–5,8%.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="case-results">
+                                    <div class="result-item">
+                                        <span class="result-val">27.100/tháng</span>
+                                        <span class="result-lbl">Đỉnh Organic Traffic từ mốc 0</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">25%–30%</span>
+                                        <span class="result-lbl">Tỷ trọng doanh số không tốn Ads</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-val">Top 1–5</span>
+                                        <span class="result-lbl">Nhiều dòng SKU chủ lực trên Google</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="case-visual">
+                                <div class="proof-frame compact">
+                                    <img
+                                        src="assets/seo-lapvip-semrush.png"
+                                        alt="Biểu đồ tăng trưởng SEO lapvip.vn trên Semrush"
+                                        class="zoomable-img"
+                                        data-caption="Báo cáo Semrush All-time của lapvip.vn: tăng trưởng Organic Traffic từ 0 lên đỉnh 27.1K/tháng với hơn 5.700 từ khóa tự nhiên và 151 lượt trích dẫn trên AI Search."
+                                    >
+                                    <div class="proof-caption">
+                                        <span class="proof-caption-left"><span class="proof-tag after">Semrush</span><span>Đỉnh 27.1K traffic/tháng</span></span>
+                                        <span class="proof-zoom-hint">Phóng to</span>
+                                    </div>
+                                </div>
+
+                                <div class="proof-frame compact">
+                                    <img
+                                        src="assets/seo-lapvip-gsc.png"
+                                        alt="Báo cáo thứ hạng Google Search Console lapvip.vn"
+                                        class="zoomable-img"
+                                        data-caption="Google Search Console lapvip.vn: từ khóa thương hiệu Top 1 (9.3K click, CTR 74,8%) và nhiều dòng máy chủ lực (Razer Blade, Dell Precision, Samsung, Lenovo) đứng Top 1–5."
+                                    >
+                                    <div class="proof-caption">
+                                        <span class="proof-caption-left"><span class="proof-tag before">Search Console</span><span>Top 1–5 dòng SKU chủ lực</span></span>
+                                        <span class="proof-zoom-hint">Phóng to</span>
+                                    </div>
+                                </div>
+
+                                <div class="proof-links">
+                                    <a href="https://lapvip.vn/" target="_blank" rel="noopener" class="proof-btn">Mở website lapvip.vn ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / LIÊN HỆ -->
+    <footer class="footer" id="lien-he">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-left">
+                    <h3>Nguyễn Văn Vượng</h3>
+                    <p>Trưởng phòng Marketing · Rất mong có dịp trao đổi trực tiếp để tìm hiểu thêm về bài toán Marketing và nhu cầu đội ngũ hiện tại của anh/chị.</p>
+                    <a href="assets/CV_Nguyen_Van_Vuong_Truong_Phong_Marketing.pdf" download class="footer-cv-btn">Tải bản CV Trưởng phòng Marketing (PDF)</a>
+                </div>
+
+                <ul class="footer-contact-list">
+                    <li><span>Điện thoại</span> <a href="tel:0868772540">0868.772.540</a> &nbsp;·&nbsp; <a href="https://zalo.me/0868772540" target="_blank" rel="noopener">Nhắn Zalo ↗</a></li>
+                    <li><span>Email</span> <a href="mailto:vuongnv.upgrade@gmail.com">vuongnv.upgrade@gmail.com</a></li>
+                    <li><span>Khu vực</span> Định Công, Hoàng Mai, Hà Nội</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">&times;</button>
+            <img src="" alt="Chi tiết minh chứng" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
